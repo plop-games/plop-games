@@ -1,0 +1,445 @@
+/* PLOP GAMES Official Website — Soft-3D Pastel Studio Theme */
+:root {
+  --bg-top: #fff8ec;
+  --bg-bot: #e3f4ff;
+  --card: #ffffff;
+  --cream: #fffaf0;
+  --edge: #eadcc4;
+  --ink: #384457;
+  --ink-soft: #64748b;
+  --coral: #ff7e67;
+  --coral-dark: #d95640;
+  --sky: #36789c;
+  --mint: #5cd6b3;
+  --yellow: #ffd166;
+  --shadow: 0 14px 32px rgba(48, 68, 96, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Hiragino Maru Gothic ProN", "Yu Gothic UI", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(160deg, var(--bg-top) 0%, #fff1f5 52%, var(--bg-bot) 100%);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--sky);
+  text-decoration: none;
+}
+
+.container {
+  width: min(100%, 1040px);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255, 250, 240, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.9);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 64px;
+  flex-wrap: wrap;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+}
+
+.brand-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.brand-name {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.nav-links a:hover {
+  color: var(--coral-dark);
+}
+
+.nav-cta {
+  background: var(--sky);
+  color: #ffffff !important;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px !important;
+}
+
+/* Hero */
+.hero {
+  padding: 28px 0 18px;
+}
+
+.hero-card {
+  background: var(--card);
+  border: 4px solid #ffffff;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.hero-banner {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-copy {
+  padding: 24px 28px 28px;
+  text-align: center;
+}
+
+.hero-copy h1 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 4vw, 34px);
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.hero-copy p {
+  margin: 0 auto 20px;
+  max-width: 680px;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 16px;
+  font-size: 15px;
+  font-weight: 900;
+  transition: transform 0.08s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, #ff9678 0%, #ff6548 100%);
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  box-shadow: 0 5px 0 #c94128, 0 8px 16px rgba(255, 101, 72, 0.25);
+}
+
+.btn-primary:active {
+  transform: translateY(2px);
+}
+
+.btn-secondary {
+  background: var(--cream);
+  color: var(--ink);
+  border: 2.5px solid var(--edge);
+  box-shadow: 0 4px 0 var(--edge);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Sections */
+.section {
+  padding: 28px 0;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.section-head.left {
+  text-align: left;
+}
+
+.pill-tag {
+  display: inline-block;
+  background: #eaf7ff;
+  color: var(--sky);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.section-head h2 {
+  margin: 0;
+  font-size: clamp(22px, 3.5vw, 28px);
+  font-weight: 900;
+}
+
+/* Games Grid */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.game-card {
+  background: var(--card);
+  border: 4px solid #ffffff;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-thumb-wrap {
+  position: relative;
+}
+
+.game-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.entry-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #36789c;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 900;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+}
+
+.badge-new {
+  background: #ff6548;
+}
+
+.badge-soon {
+  position: static;
+  background: #f59e0b;
+}
+
+.game-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.game-body h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.game-genre {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--sky);
+}
+
+.game-desc {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+  flex: 1;
+}
+
+.game-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 8px;
+}
+
+.game-meta span {
+  background: var(--cream);
+  border: 1.5px solid var(--edge);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.game-card-soon {
+  justify-content: center;
+  background: linear-gradient(160deg, #fffaf0 0%, #f0f9ff 100%);
+  border-style: dashed;
+  border-color: #d8c8ad;
+}
+
+.soon-box {
+  padding: 36px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.soon-icon {
+  font-size: 42px;
+}
+
+.soon-box h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.soon-box p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* About */
+.about-card, .legal-card {
+  background: var(--card);
+  border: 4px solid #ffffff;
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.pillar {
+  background: var(--cream);
+  border: 2px solid var(--edge);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.pillar-icon {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.pillar h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.pillar p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+/* Legal / Privacy Page */
+.legal-card h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.legal-updated {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.legal-card h2 {
+  margin: 22px 0 8px;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--sky);
+}
+
+.legal-card p, .legal-card li {
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 28px;
+  padding: 26px 0 36px;
+  border-top: 2px solid rgba(255, 255, 255, 0.85);
+  background: rgba(255, 250, 240, 0.72);
+}
+
+.footer-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
